@@ -1,0 +1,171 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [ 4 0 R 6 0 R 8 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2396 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+14 TL
+(Paddy Leaf Disease Detection - ML Model Training Report) Tj
+T* () Tj
+T* (Generated on: 2026-04-06) Tj
+T* (Project path: /Users/minadadehiwala/SLIIT/Msc/AI/App) Tj
+T* () Tj
+T* (1\) Objective) Tj
+T* (Build an on-device paddy leaf disease classifier for Android Flutter app,) Tj
+T* (with offline inference via TensorFlow Lite and Firebase-backed model delivery/history.) Tj
+T* () Tj
+T* (2\) Dataset) Tj
+T* (Source: Kaggle dataset nirmalsankalana/rice-leaf-disease-image) Tj
+T* (Classes: Bacterialblight, Blast, Brownspot, Tungro) Tj
+T* (Total images used: 5932) Tj
+T* (Train/Val/Test split: 4152/890/890) Tj
+T* (Split method: stratified split \(train_test_split with random_state=42\).) Tj
+T* () Tj
+T* (3\) Training Environment) Tj
+T* (Training host: Mac local environment \(no AWS\).) Tj
+T* (TensorFlow version in training venv: 2.21.0) Tj
+T* (Flutter baseline in project: 3.41.6 \(Dart 3.11.4\).) Tj
+T* (Firebase CLI: 15.13.0, FlutterFire CLI: 1.3.2) Tj
+T* () Tj
+T* (4\) Pipeline and Model Design) Tj
+T* (Training script: ml/scripts/train_and_export.py) Tj
+T* (Input size: 224x224 RGB) Tj
+T* (Augmentations by profile: light/medium/high \(flip, rotation, zoom, contrast, translation\).) Tj
+T* (Backbones supported: MobileNetV3Small, MobileNetV3Large, EfficientNetV2B0.) Tj
+T* () Tj
+T* (Critical compatibility fix:) Tj
+T* (Classifier head uses Conv2D\(1x1\) + GlobalAveragePooling + Softmax,) Tj
+T* (instead of Dense, to avoid FULLY_CONNECTED:v12 runtime issues seen on Android LiteRT.) Tj
+T* () Tj
+T* (5\) Exported Profiles) Tj
+T* () Tj
+T* (Profile A: v2-fast) Tj
+T* (- profile/backbone: fast / mobilenet_v3_small) Tj
+T* (- imageSize: 224, batchSize: 32) Tj
+T* (- headEpochs: 10, fineTuneEpochs: 0) Tj
+T* (- dropout: 0.2, headLr: 0.001, fineTuneLr: 0.0001) Tj
+T* (- augmentation: medium) Tj
+T* (- quantization requested/actual: dynamic / dynamic) Tj
+T* (- test accuracy: 0.987640, test loss: 0.074244) Tj
+T* (- model size: 1131592 bytes) Tj
+T* (- model SHA-256: 4eb658efc2ea5d4ae6a4f4f0f7e0aa3c13e07beed9a64fab5b397e8ec0f667ef) Tj
+T* (- labels SHA-256: f635102271e4a420261d2bd4aae08f68cca31ef42eacdfbea1f54ebc2ca28a6b) Tj
+T* (- TFLite ops: MUL:v1, ADD:v1, CONV_2D:v5, HARD_SWISH:v1, DEPTHWISE_CONV_2D:v6, MEAN:v1, SOFTMAX:v1) Tj
+T* () Tj
+T* (Profile B: v2-accurate \(currently selected for app assets\)) Tj
+T* (- profile/backbone: accurate / mobilenet_v3_large) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2770 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+14 TL
+(- imageSize: 224, batchSize: 24) Tj
+T* (- headEpochs: 12, fineTuneEpochs: 8) Tj
+T* (- epochsTrained: 20) Tj
+T* (- dropout: 0.25, headLr: 0.0008, fineTuneLr: 8e-05) Tj
+T* (- augmentation: high) Tj
+T* (- quantization requested/actual: float16 / float16) Tj
+T* (- test accuracy: 1.000000, test loss: 0.003327) Tj
+T* (- model size: 6045736 bytes) Tj
+T* (- model SHA-256: bcd7b082861af73331ca5ba0730a9cd9677b75b5911a1f83150a9d4f216d2ad4) Tj
+T* (- labels SHA-256: f635102271e4a420261d2bd4aae08f68cca31ef42eacdfbea1f54ebc2ca28a6b) Tj
+T* (- TFLite ops: DEQUANTIZE:v3, MUL:v1, ADD:v1, CONV_2D:v1, HARD_SWISH:v1, DEPTHWISE_CONV_2D:v1, MEAN:v1, SOFTMAX:v1) Tj
+T* () Tj
+T* (6\) Mobile App Integration Details) Tj
+T* (Bundled model path: mobile/assets/models/model.tflite) Tj
+T* (Bundled labels path: mobile/assets/models/labels.txt) Tj
+T* (Bundled model size: 6045736 bytes) Tj
+T* (Bundled model SHA-256: bcd7b082861af73331ca5ba0730a9cd9677b75b5911a1f83150a9d4f216d2ad4) Tj
+T* (Bundled labels SHA-256: f635102271e4a420261d2bd4aae08f68cca31ef42eacdfbea1f54ebc2ca28a6b) Tj
+T* () Tj
+T* (Runtime behavior:) Tj
+T* (- App first prepares bundled model, then optionally updates from Firebase manifest/storage.) Tj
+T* (- Downloaded model is verified with SHA-256 before activation.) Tj
+T* (- If downloaded/cached model fails to load, app auto-recovers to bundled model.) Tj
+T* (- Inference is fully offline once model is available on device.) Tj
+T* () Tj
+T* (Preprocessing alignment fix in app:) Tj
+T* (- Input tensor now passes raw RGB values \(0..255\).) Tj
+T* (- MobileNet preprocessing is applied inside model graph.) Tj
+T* () Tj
+T* (7\) Firebase and Offline-First Data) Tj
+T* (Firestore manifest document: config/model_current) Tj
+T* (Storage paths: models/{version}/model.tflite and labels.txt) Tj
+T* (Prediction history: users/{uid}/predictions/{id}) Tj
+T* (Rules status in project files: model manifest/model files allow public read; user history remains uid-scoped.) Tj
+T* () Tj
+T* (8\) QA Build Artifacts \(Android\)) Tj
+T* (Release APKs available in: mobile/build/app/outputs/flutter-apk/) Tj
+T* (- app-release.apk \(universal\)) Tj
+T* (- app-arm64-v8a-release.apk) Tj
+T* (- app-armeabi-v7a-release.apk) Tj
+T* (- app-x86_64-release.apk) Tj
+T* (Note: current release build is debug-key signed for internal QA only.) Tj
+T* () Tj
+T* (9\) Limitations and Recommendations) Tj
+T* (- Metrics are from one holdout split; for academic rigor, add k-fold cross-validation.) Tj
+T* (- Validate with unseen field photos \(different lighting/devices/backgrounds\).) Tj
+T* (- Consider calibration and confidence thresholding for safer user messaging.) Tj
+T* (- For production distribution, configure proper release keystore signing and app hardening.) Tj
+T* () Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 451 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+14 TL
+(10\) Reproducibility Commands) Tj
+T* (cd ml && source .venv/bin/activate) Tj
+T* (./scripts/download_dataset.sh) Tj
+T* (python scripts/train_and_export.py --dataset-dir data/raw/rice-leaf-disease-image --artifacts-dir artifacts --version v2-accurate --profile accurate) Tj
+T* (python scripts/verify_artifacts.py --artifact-dir artifacts/v2-accurate) Tj
+T* (cd ../mobile && ./scripts/sync_model_assets.sh v2-accurate) Tj
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000000331 00000 n 
+0000002779 00000 n 
+0000002905 00000 n 
+0000005727 00000 n 
+0000005853 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6355
+%%EOF

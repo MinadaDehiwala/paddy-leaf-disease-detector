@@ -1,0 +1,194 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 692 >>
+stream
+0.100 0.350 0.210 rg 0.00 814.00 595.00 28.00 re f
+BT 1.000 1.000 1.000 rg /F2 10.00 Tf 50.00 823.00 Td (Paddy Leaf Disease Detector - ML Report) Tj ET
+BT 0.050 0.250 0.150 rg /F2 26.00 Tf 50.00 622.00 Td (Paddy Leaf Disease Detection) Tj ET
+BT 0.150 0.350 0.220 rg /F1 15.00 Tf 50.00 580.00 Td (Machine Learning Training & Deployment Report) Tj ET
+BT 0.250 0.250 0.250 rg /F1 11.00 Tf 50.00 538.00 Td (Generated: 2026-04-06 11:58  |  Location: /Users/minadadehiwala/SLIIT/Msc/AI/App) Tj ET
+BT 0.250 0.250 0.250 rg /F1 11.00 Tf 50.00 520.00 Td (Program: MSc AI Project \(University Assignment\)) Tj ET
+BT 0.450 0.450 0.450 rg /F1 8.50 Tf 50.00 26.00 Td (Paddy Leaf ML Report  |  Page 1) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4296 >>
+stream
+0.750 0.750 0.750 RG 0.60 w 50.00 804.00 m 545.00 804.00 l S
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 768.00 Td (1. Project Goal) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 743.00 Td (This project builds an offline-capable mobile classifier for paddy leaf diseases. The app) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 728.00 Td (performs on-device inference using TensorFlow Lite and uses Firebase for optional cloud) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 713.00 Td (sync of prediction metadata and model version updates.) Tj ET
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 683.00 Td (2. Dataset and Problem Definition) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 658.00 Td (Dataset source: Kaggle - nirmalsankalana/rice-leaf-disease-image.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 641.00 Td (Target classes \(4\): Bacterialblight, Blast, Brownspot, Tungro.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 624.00 Td (Total images used: 5932.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 607.00 Td (Split strategy: stratified 70/15/15 using random_state=42.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 591.00 Td (? Train: 4152 images) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 577.00 Td (? Validation: 890 images) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 563.00 Td (? Test: 890 images) Tj ET
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 535.00 Td (3. Model Architecture and Techniques) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 501.00 Td (3.1 Core Approach) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 482.00 Td (Technique: transfer learning with ImageNet-pretrained backbones. Training starts with) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 467.00 Td (frozen backbone \(head training\), then performs selective fine-tuning \(for accurate) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 452.00 Td (profile\).) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 426.00 Td (3.2 Backbones Used) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 408.00 Td (? v2-fast: MobileNetV3Small \(optimized for speed/size\).) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 394.00 Td (? v2-accurate: MobileNetV3Large \(optimized for accuracy\).) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 370.00 Td (3.3 Classification Head \(Compatibility-Safe\)) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 351.00 Td (A compatibility-safe head is used instead of Dense: Dropout -> Conv2D\(1x1\) ->) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 336.00 Td (GlobalAveragePooling2D -> Softmax.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 319.00 Td (Reason: avoids FULLY_CONNECTED:v12 operator incompatibility on some Android LiteRT/TFLite) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 304.00 Td (runtimes.) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 278.00 Td (3.4 Data Augmentation) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 259.00 Td (Augmentation is profile-based:) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 243.00 Td (? light: horizontal flip, small rotation.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 229.00 Td (? medium: horizontal flip, moderate rotation, zoom, contrast.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 215.00 Td (? high: horizontal+vertical flip, stronger rotation, zoom, contrast, translation.) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 191.00 Td (3.5 Training Stabilization) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 173.00 Td (? EarlyStopping on val_accuracy \(patience=4, restore_best_weights=True\).) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 159.00 Td (? ReduceLROnPlateau on val_loss \(factor=0.2, patience=2, min_lr=1e-6\).) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 145.00 Td (? BatchNorm layers kept frozen during fine-tuning for stability.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 131.00 Td (? Class weights enabled for accurate profile.) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 107.00 Td (3.6 Quantization and Export) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 89.00 Td (? v2-fast: dynamic range quantization.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 75.00 Td (? v2-accurate: float16 quantization.) Tj ET
+BT 0.450 0.450 0.450 rg /F1 8.50 Tf 50.00 26.00 Td (Paddy Leaf ML Report  |  Page 2) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 240 >>
+stream
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 782.00 Td (Each export includes model.tflite, labels.txt, metrics.json, checksums.json \(SHA-256\).) Tj ET
+BT 0.450 0.450 0.450 rg /F1 8.50 Tf 50.00 26.00 Td (Paddy Leaf ML Report  |  Page 3) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 5193 >>
+stream
+0.750 0.750 0.750 RG 0.60 w 50.00 804.00 m 545.00 804.00 l S
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 768.00 Td (4. Exact Trained Configurations) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 734.00 Td (4.1 v2-fast \(Speed-optimized\)) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 716.00 Td (backbone=mobilenet_v3_small, imageSize=224, batchSize=32) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 703.00 Td (headEpochs=10, fineTuneEpochs=0, epochsTrained=10) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 690.00 Td (dropout=0.2, headLr=0.001, fineTuneLr=0.0001) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 677.00 Td (augmentation=medium, quantization=dynamic -> dynamic) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 664.00 Td (test_accuracy=0.987640, test_loss=0.074244) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 651.00 Td (macro_f1=0.988110, weighted_f1=0.987644) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 638.00 Td (model_size_bytes=1131592) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 625.00 Td (model_sha256=4eb658efc2ea5d4ae6a4f4f0f7e0aa3c13e07beed9a64fab5b397e8ec0f667ef) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 612.00 Td (labels_sha256=f635102271e4a420261d2bd4aae08f68cca31ef42eacdfbea1f54ebc2ca28a6b) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 598.00 Td (Class-wise \(precision / recall / F1\):) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 582.00 Td (? Bacterialblight: 0.9832 / 0.9832 / 0.9832 \(support=238\)) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 568.00 Td (? Blast: 0.9729 / 0.9954 / 0.9840 \(support=216\)) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 554.00 Td (? Brownspot: 0.9957 / 0.9750 / 0.9853 \(support=240\)) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 540.00 Td (? Tungro: 1.0000 / 1.0000 / 1.0000 \(support=196\)) Tj ET
+BT 0.100 0.200 0.300 rg /F2 12.00 Tf 50.00 516.00 Td (4.2 v2-accurate \(Accuracy-optimized, selected in app\)) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 498.00 Td (backbone=mobilenet_v3_large, imageSize=224, batchSize=24) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 485.00 Td (headEpochs=12, fineTuneEpochs=8, epochsTrained=20) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 472.00 Td (dropout=0.25, headLr=0.0008, fineTuneLr=8e-05) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 459.00 Td (augmentation=high, quantization=float16 -> float16) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 446.00 Td (test_accuracy=1.000000, test_loss=0.003327) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 433.00 Td (macro_f1=1.000000, weighted_f1=1.000000) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 420.00 Td (model_size_bytes=6045736) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 407.00 Td (model_sha256=bcd7b082861af73331ca5ba0730a9cd9677b75b5911a1f83150a9d4f216d2ad4) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 394.00 Td (labels_sha256=f635102271e4a420261d2bd4aae08f68cca31ef42eacdfbea1f54ebc2ca28a6b) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 380.00 Td (Class-wise \(precision / recall / F1\): all 1.0000 on this holdout split.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 363.00 Td (Confusion matrix \(rows=true, cols=pred\): [[238, 0, 0, 0], [0, 216, 0, 0], [0, 0, 240, 0],) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 348.00 Td ([0, 0, 0, 196]]) Tj ET
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 318.00 Td (5. TFLite Runtime Compatibility Notes) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 293.00 Td (Observed issue earlier: Android runtime rejected FULLY_CONNECTED:v12. The export path was) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 278.00 Td (updated to eliminate that operator from the classifier head.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 261.00 Td (Current operators:) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 245.00 Td (? v2-fast: MUL:v1, ADD:v1, CONV_2D:v5, HARD_SWISH:v1, DEPTHWISE_CONV_2D:v6, MEAN:v1,) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 231.00 Td (SOFTMAX:v1) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 217.00 Td (? v2-accurate: DEQUANTIZE:v3, MUL:v1, ADD:v1, CONV_2D:v1, HARD_SWISH:v1,) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 203.00 Td (DEPTHWISE_CONV_2D:v1, MEAN:v1, SOFTMAX:v1) Tj ET
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 175.00 Td (6. Mobile Inference Integration) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 150.00 Td (Input pipeline: decode image -> resize to 224x224 -> feed raw RGB values \(0..255\).) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 135.00 Td (MobileNet preprocessing is performed inside the model graph.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.50 Tf 50.00 118.00 Td (Selected bundled runtime artifact in app currently matches v2-accurate checksums.) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 102.00 Td (bundled_model=/Users/minadadehiwala/SLIIT/Msc/AI/App/mobile/assets/models/model.tflite) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 89.00 Td (bundled_model_size_bytes=6045736) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 76.00 Td (bundled_labels=/Users/minadadehiwala/SLIIT/Msc/AI/App/mobile/assets/models/labels.txt) Tj ET
+BT 0.450 0.450 0.450 rg /F1 8.50 Tf 50.00 26.00 Td (Paddy Leaf ML Report  |  Page 4) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 2337 >>
+stream
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 782.00 Td (7. Reliability Fallbacks Implemented for QA) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 758.00 Td (? If cloud/cached model fails to load, app auto-resets to bundled model.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 744.00 Td (? If inference throws runtime model error, app retries once with bundled fallback.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 730.00 Td (? If image picker fails, app shows non-fatal error instead of crashing.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 716.00 Td (? Image render errors are handled with errorBuilder and recovery message.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 702.00 Td (? Probability outputs are sanitized \(NaN/invalid handling + normalization\).) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 688.00 Td (? Offline-first history keeps working when network/Firebase is unavailable.) Tj ET
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 660.00 Td (8. Reproducibility Commands) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 636.00 Td (cd ml && source .venv/bin/activate) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 623.00 Td (./scripts/download_dataset.sh) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 610.00 Td (python scripts/train_and_export.py --dataset-dir data/raw/rice-leaf-disease-image) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 597.00 Td (--artifacts-dir artifacts --version v2-accurate --profile accurate) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 584.00 Td (python scripts/verify_artifacts.py --artifact-dir artifacts/v2-accurate) Tj ET
+BT 0.100 0.100 0.100 rg /F3 9.20 Tf 60.00 571.00 Td (cd ../mobile && ./scripts/sync_model_assets.sh v2-accurate) Tj ET
+BT 0.080 0.220 0.140 rg /F2 15.00 Tf 50.00 544.00 Td (9. Notes for Academic Reporting) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 520.00 Td (? Excellent holdout performance indicates strong separability in this dataset.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 506.00 Td (? For higher scientific rigor: include cross-validation and external field-image validation.) Tj ET
+BT 0.000 0.000 0.000 rg /F1 10.20 Tf 66.00 492.00 Td (? Mention possible dataset bias/domain-shift risk under real farm conditions.) Tj ET
+BT 0.450 0.450 0.450 rg /F1 8.50 Tf 50.00 26.00 Td (Paddy Leaf ML Report  |  Page 5) Tj ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000150 00000 n 
+0000000220 00000 n 
+0000000295 00000 n 
+0000000363 00000 n 
+0000000509 00000 n 
+0000001252 00000 n 
+0000001398 00000 n 
+0000005746 00000 n 
+0000005894 00000 n 
+0000006186 00000 n 
+0000006334 00000 n 
+0000011580 00000 n 
+0000011728 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+14118
+%%EOF

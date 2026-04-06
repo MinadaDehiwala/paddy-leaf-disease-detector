@@ -1,0 +1,39 @@
+name: paddy_leaf_disease_detector
+description: On-device paddy leaf disease detector with Firebase-backed history and model updates.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  image_picker: ^1.1.2
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.2
+  cloud_firestore: ^5.6.6
+  firebase_storage: ^12.4.5
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  crypto: ^3.0.6
+  image: ^4.5.4
+  tflite_flutter: ^0.12.1
+  shared_preferences: ^2.5.3
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  firebase_auth_mocks: ^0.14.1
+  firebase_storage_mocks: ^0.7.0
+  fake_cloud_firestore: ^3.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/model.tflite
+    - assets/models/labels.txt

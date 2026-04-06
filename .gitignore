@@ -1,0 +1,31 @@
+# Flutter
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/ios/Pods/
+**/ios/.symlinks/
+**/android/.gradle/
+**/android/local.properties
+
+# Python
+**/.venv/
+**/__pycache__/
+*.pyc
+
+# Data/artifacts
+ml/data/raw/
+ml/data/processed/
+ml/artifacts/
+ml/logs/
+
+# Firebase/local creds
+firebase/.firebaserc
+firebase/.env.demo-users
+*.service-account.json
+mobile/android/app/google-services.json
+mobile/ios/Runner/GoogleService-Info.plist
+
+# Mac
+.DS_Store

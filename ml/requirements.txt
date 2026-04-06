@@ -1,0 +1,10 @@
+tensorflow==2.21.0
+numpy==2.2.6
+pandas==2.3.0
+scikit-learn==1.7.0
+matplotlib==3.10.3
+pillow==11.2.1
+kaggle==1.7.4.5
+google-cloud-storage==2.19.0
+google-cloud-firestore==2.26.0
+python-dotenv==1.0.1
